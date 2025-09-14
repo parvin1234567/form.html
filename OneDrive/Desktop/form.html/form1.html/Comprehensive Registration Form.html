@@ -1,54 +1,40 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>Registration Form</title>
+    
+    <title>Document</title>
 </head>
 <body>
+    <h1>Registration Form</h1>
+    <form action="">
+        name:<input type="text" name="name" placeholder="enter your full name" required/><br><br>
+        Email:<input type="Email" name="Email" placeholder="enter your Email address" /><br><br>
+        password:<input type="password" name="password" placeholder="enter your password"/><br><br>
+        confirm password:<input type="confirm password" name="confirm password" placeholder=" confirm your password"/><br><br>
+        birthdate:<input type="date" id="birthdate" name="birthdate" /><br><br>
+        <label for="gender">Gender:</label>
+        <select id="gender" name="gender">
+        <option value="">--Select Gender--</option>
+        <option value="male">Male</option>  
+        <option value="female">Female</option>
+        <option value="other">Other</option>
+        </select><br><br>
+        <p>Select a subscription plan:</p>
 
-  <h2>Registration Form</h2>
+      <label>
+      <input type="radio" name="subscription" value="free">Free</label><br>
+    <label>
+  <input type="radio" name="subscription" value="basic">Basic</label><br>
+   <label>
+  <input type="radio" name="subscription" value="premium"> Premium</label>
+  <p>select a hobbies</p>
+     <label><input type="checkbox" name="hobbies" value="reading">reading </label><br>
+    <label><input type="checkbox" name="hobbies" value="traveling">traveling</label><br>
+    <label><input type="checkbox" name="hobbies" value="sports">sports</label><br><br>
+    img:<img src="data:image/jpeg;base64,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" alt="girl image">
+    
+   <button>submit</button><br><br>
 
-  < action="/submit" method="POST" enctype="multipart/form-data">
-
-    <li>Full Name:</li><br>
-    <input type="text" name="fullname" placeholder="Full Name" required><br><br>
-
-    <li>Email:</li><br>
-    <input type="email" name="email" placeholder="Email Address" required><br><br>
-
-    <li>Password:</li><br>
-    <input type="password" name="password" placeholder="Password" required><br><br>
-
-    <li>Confirm Password:</li><br>
-    <input type="password" name="confirm_password" placeholder="Confirm Password" required><br><br>
-
-    <li>Birthdate:</li><br>
-    <input type="date" name="birthdate" required><br><br>
-
-    <li>Gender:</li><br>
-    <select name="gender" required>
-      <option value="">Select Gender</option>
-      <option value="male">Male</option>
-      <option value="female">Female</option>
-      <option value="other">Other</option>
-    </select><br><br>
-
-    <li>Subscription Plan:</li><br>
-    <li><input type="radio" name="subscription" value="free" required> Free</li>
-    <li><input type="radio" name="subscription" value="basic"> Basic</li>
-    <li><input type="radio" name="subscription" value="premium"> Premium</li><br><br>
-
-    <li>Hobbies:</li><br>
-    <li><input type="checkbox" name="hobbies" value="reading"> Reading</li>
-    <li><input type="checkbox" name="hobbies" value="traveling"> Traveling</li>
-    <li><input type="checkbox" name="hobbies" value="coding"> Coding</li>
-    <li><input type="checkbox" name="hobbies" value="sports"> Sports</li><br><br>
-
-    <li>Upload Profile Picture:</li><br>
-    <input type="file" name="profile_picture" accept="image/*"><br><br>
-
-    <button type="submit">Register</button>
-
-  </form>
-
+    </form>
 </body>
 </html>
